@@ -130,9 +130,9 @@ curl "https://api.telegram.org/bot<YOUR_TOKEN>/setWebhook?url=https://your-worke
 - **محدودسازی نرخ درخواست (`rate limiting`) رو `/api/send`**: برای جلوگیری از سوءاستفاده از فرم وب عمومی، محدودیت بر اساس `IP` یا لینک اضافه کنین.
 - **`Cloudflare Access`**: اگه روی این پروژه یه پنل مدیریتی اضافه کردین، به‌جای پیاده‌سازی دستی احراز هویت، از [`Cloudflare Access`](https://developers.cloudflare.com/cloudflare-one/policies/access/) استفاده کنین.
 
-## 📄 لایسنس
 
-`MIT` — استفاده، fork، و تغییرش آزاده.
+
+
 
 ---
 
